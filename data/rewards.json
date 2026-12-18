@@ -1,21 +1,23 @@
 {
-  "checkedAt": "2026-12-17T22:03:19.263960+00:00",
+  "checkedAt": "2026-12-18T05:20:39.537978+00:00",
   "intervalHours": 6,
   "disclaimer": "Public-page monitoring only. No account login, eligibility verification, claims, or payments.",
   "sources": [
     {
       "name": "Bitcoin Entdecken",
       "url": "https://bitcoin-entdecken.de/",
-      "checkedAt": "2026-12-17T22:03:19.263990+00:00",
-      "accessible": false,
-      "httpStatus": null,
-      "indicators": [],
-      "note": "Could not verify this page automatically: TimeoutError"
+      "checkedAt": "2026-12-18T05:20:39.537986+00:00",
+      "accessible": true,
+      "httpStatus": 200,
+      "indicators": [
+        "bitcoin"
+      ],
+      "note": "Public page checked. Keywords are clues only; they do not confirm an available reward or payment."
     },
     {
       "name": "BTC GACHA",
       "url": "https://www.btcgacha.com/",
-      "checkedAt": "2026-12-17T22:03:39.387308+00:00",
+      "checkedAt": "2026-12-18T05:20:40.053698+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -32,7 +34,7 @@
     {
       "name": "MintSats",
       "url": "https://mintsats.app/",
-      "checkedAt": "2026-12-17T22:03:39.694428+00:00",
+      "checkedAt": "2026-12-18T05:20:40.297804+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -48,7 +50,7 @@
     {
       "name": "Free Crypto World",
       "url": "https://freecrypto.world/",
-      "checkedAt": "2026-12-17T22:03:40.310563+00:00",
+      "checkedAt": "2026-12-18T05:20:40.848915+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -66,7 +68,7 @@
     {
       "name": "sMiles",
       "url": "https://www.smilesbitcoin.com/",
-      "checkedAt": "2026-12-17T22:03:40.505224+00:00",
+      "checkedAt": "2026-12-18T05:20:41.183514+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -80,7 +82,7 @@
     {
       "name": "FreeBitcoin",
       "url": "https://freebitco.in/",
-      "checkedAt": "2026-12-17T22:03:40.711984+00:00",
+      "checkedAt": "2026-12-18T05:20:41.359538+00:00",
       "accessible": false,
       "httpStatus": null,
       "indicators": [],
