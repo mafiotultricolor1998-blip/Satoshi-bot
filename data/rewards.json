@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-28T06:28:47.093109+00:00",
+  "checkedAt": "2026-12-28T22:26:59.222035+00:00",
   "intervalHours": 6,
   "disclaimer": "Public-page monitoring only. No account login, eligibility verification, claims, or payments.",
   "sources": [
     {
       "name": "Bitcoin Entdecken",
       "url": "https://bitcoin-entdecken.de/",
-      "checkedAt": "2026-12-28T06:28:47.093121+00:00",
+      "checkedAt": "2026-12-28T22:26:59.222047+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -18,7 +18,7 @@
     {
       "name": "BTC GACHA",
       "url": "https://www.btcgacha.com/",
-      "checkedAt": "2026-12-28T06:28:47.930308+00:00",
+      "checkedAt": "2026-12-28T22:26:59.832928+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -35,7 +35,7 @@
     {
       "name": "MintSats",
       "url": "https://mintsats.app/",
-      "checkedAt": "2026-12-28T06:28:48.160916+00:00",
+      "checkedAt": "2026-12-28T22:27:00.201026+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -51,7 +51,7 @@
     {
       "name": "Free Crypto World",
       "url": "https://freecrypto.world/",
-      "checkedAt": "2026-12-28T06:28:48.948617+00:00",
+      "checkedAt": "2026-12-28T22:27:00.978579+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -69,7 +69,7 @@
     {
       "name": "sMiles",
       "url": "https://www.smilesbitcoin.com/",
-      "checkedAt": "2026-12-28T06:28:49.227298+00:00",
+      "checkedAt": "2026-12-28T22:27:01.305879+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -83,7 +83,7 @@
     {
       "name": "FreeBitcoin",
       "url": "https://freebitco.in/",
-      "checkedAt": "2026-12-28T06:28:49.382502+00:00",
+      "checkedAt": "2026-12-28T22:27:01.471419+00:00",
       "accessible": false,
       "httpStatus": null,
       "indicators": [],
