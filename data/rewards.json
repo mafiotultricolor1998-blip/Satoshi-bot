@@ -1,15 +1,16 @@
 {
-  "checkedAt": "2027-01-01T19:51:27.594741+00:00",
+  "checkedAt": "2027-01-02T06:09:31.685508+00:00",
   "intervalHours": 6,
   "disclaimer": "Public-page monitoring only. No account login, eligibility verification, claims, or payments.",
   "sources": [
     {
       "name": "Bitcoin Entdecken",
       "url": "https://bitcoin-entdecken.de/",
-      "checkedAt": "2027-01-01T19:51:27.594751+00:00",
+      "checkedAt": "2027-01-02T06:09:31.685525+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
+        "satoshi",
         "bitcoin"
       ],
       "note": "Public page checked. Keywords are clues only; they do not confirm an available reward or payment."
@@ -17,7 +18,7 @@
     {
       "name": "BTC GACHA",
       "url": "https://www.btcgacha.com/",
-      "checkedAt": "2027-01-01T19:51:28.206937+00:00",
+      "checkedAt": "2027-01-02T06:09:32.171468+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -34,7 +35,7 @@
     {
       "name": "MintSats",
       "url": "https://mintsats.app/",
-      "checkedAt": "2027-01-01T19:51:28.452195+00:00",
+      "checkedAt": "2027-01-02T06:09:32.336605+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -50,7 +51,7 @@
     {
       "name": "Free Crypto World",
       "url": "https://freecrypto.world/",
-      "checkedAt": "2027-01-01T19:51:29.053863+00:00",
+      "checkedAt": "2027-01-02T06:09:32.774409+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -68,7 +69,7 @@
     {
       "name": "sMiles",
       "url": "https://www.smilesbitcoin.com/",
-      "checkedAt": "2027-01-01T19:51:29.573306+00:00",
+      "checkedAt": "2027-01-02T06:09:32.873603+00:00",
       "accessible": true,
       "httpStatus": 200,
       "indicators": [
@@ -82,7 +83,7 @@
     {
       "name": "FreeBitcoin",
       "url": "https://freebitco.in/",
-      "checkedAt": "2027-01-01T19:51:29.738868+00:00",
+      "checkedAt": "2027-01-02T06:09:32.974052+00:00",
       "accessible": false,
       "httpStatus": null,
       "indicators": [],
